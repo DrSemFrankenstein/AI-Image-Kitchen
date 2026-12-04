@@ -24,9 +24,10 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      - run: npm run build:pages
+      - name: Build for GitHub Pages
+        run: npm run build:pages
         env:
-          VITE_BASE_PATH: /simon-ai-image-kitchen/
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -6,7 +6,11 @@ This is **not** a commercial product. It is a hands-on demo I built to show how 
 
 ## Try the live example
 
-**Open the app:** [https://drsemfrankenstein.github.io/simon-ai-image-kitchen/](https://drsemfrankenstein.github.io/simon-ai-image-kitchen/)
+**Open the app (GitHub Pages):** [https://drsemfrankenstein.github.io/AI-Image-Kitchen/](https://drsemfrankenstein.github.io/AI-Image-Kitchen/)
+
+After you rename the repository to `simon-ai-image-kitchen`, the same app will be at `https://drsemfrankenstein.github.io/simon-ai-image-kitchen/` (the deploy workflow uses the repo name automatically).
+
+**Seeing “There isn't a GitHub Pages site here”?** Enable Pages once: repo **Settings → Pages → Build and deployment → Source: GitHub Actions**, then open the **Actions** tab and rerun **Deploy GitHub Pages** (or push to `main`).
 
 1. Accept the Privacy Policy and Disclaimer on first visit.  
 2. Open **Settings** and paste your [Gemini API key](https://aistudio.google.com/apikey) (required for generation). Unsplash and Pixabay keys are optional; **Wikimedia Commons** works without keys.  
@@ -97,7 +101,7 @@ Open **Settings** and add a [Gemini API key](https://aistudio.google.com/apikey)
 | `npm run build` | Production build in `dist/` |
 | `npm run preview` | Preview the build |
 
-Deploy `dist/` to any static host (GitHub Pages, Cloudflare Pages, Vercel). This project uses GitHub Actions ([deploy-pages.yml](./.github/workflows/deploy-pages.yml)) with `VITE_BASE_PATH=/simon-ai-image-kitchen/` for the live example above.
+Deploy `dist/` to any static host (GitHub Pages, Cloudflare Pages, Vercel). This project uses GitHub Actions ([deploy-pages.yml](./.github/workflows/deploy-pages.yml)) with `VITE_BASE_PATH=/<repository-name>/` for the live example above.
 
 ## Before you publish (checklist)
 

@@ -25,9 +25,14 @@ After rename, enable Pages once:
 1. Repo **Settings** → **Pages**
 2. **Build and deployment** → Source: **GitHub Actions**
 
-Live site (after first successful deploy):
+Live site (repo name = URL path):
 
-https://drsemfrankenstein.github.io/simon-ai-image-kitchen/
+| Repository name | Live URL |
+| --- | --- |
+| `AI-Image-Kitchen` (current) | https://drsemfrankenstein.github.io/AI-Image-Kitchen/ |
+| `simon-ai-image-kitchen` (after rename) | https://drsemfrankenstein.github.io/simon-ai-image-kitchen/ |
+
+The workflow sets `VITE_BASE_PATH` from the repository name on each deploy.
 
 ## 3. PWA Install button
 
