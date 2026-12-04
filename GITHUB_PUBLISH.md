@@ -1,6 +1,6 @@
 # GitHub: rename repo, Pages, and PWA
 
-## 1. Rename repository (required for correct URL)
+## 1. Rename repository (optional; URLs below work with current name)
 
 The repo is still [AI-Image-Kitchen](https://github.com/DrSemFrankenstein/AI-Image-Kitchen). Rename it to match the app and Pages base path:
 
@@ -20,10 +20,13 @@ New repo URL: https://github.com/DrSemFrankenstein/simon-ai-image-kitchen
 
 Pushing to `main` runs [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml).
 
-After rename, enable Pages once:
+**Enable Pages once** (do this before the site can go live; rename is not required):
 
 1. Repo **Settings** → **Pages**
 2. **Build and deployment** → Source: **GitHub Actions**
+3. **Actions** → **Deploy GitHub Pages** → **Re-run all jobs** (or push to `main`)
+
+If **build** succeeds but **deploy** fails on `deploy-pages`, Pages source is almost always still set to “Deploy from a branch” instead of **GitHub Actions**.
 
 Live site (repo name = URL path):
 
