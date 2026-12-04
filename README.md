@@ -1,12 +1,21 @@
 # Simon AI Image Kitchen
 
-**Live demo (GitHub Pages):** https://drsemfrankenstein.github.io/simon-ai-image-kitchen/ (after repo rename and deploy; see [GITHUB_PUBLISH.md](./GITHUB_PUBLISH.md)).
-
-Repository: https://github.com/DrSemFrankenstein/simon-ai-image-kitchen (rename from `AI-Image-Kitchen` in GitHub Settings if needed).
-
 A small portfolio project that helps you sketch **app icons, logos, and stickers** without opening a full design suite. Pick two photos or emojis, add a short text idea, choose a style, and let **Google Gemini** merge them into something you can export for mockups and side projects.
 
 This is **not** a commercial product. It is a hands-on demo I built to show how a modern front end can combine **open APIs**, **bring-your-own-key AI**, and a **progressive web app** in one place, with no paid backend.
+
+## Try the live example
+
+**Open the app:** [https://drsemfrankenstein.github.io/simon-ai-image-kitchen/](https://drsemfrankenstein.github.io/simon-ai-image-kitchen/)
+
+1. Accept the Privacy Policy and Disclaimer on first visit.  
+2. Open **Settings** and paste your [Gemini API key](https://aistudio.google.com/apikey) (required for generation). Unsplash and Pixabay keys are optional; **Wikimedia Commons** works without keys.  
+3. Pick two images from **Browse** or **Quick pick**, choose a **Style**, then **Generate**.  
+4. In Chrome or Edge, use **Install** in the address bar to add the PWA to your device.
+
+The hosted build is static GitHub Pages only. Keys stay in your browser session; nothing is stored on a project server.
+
+Repo: [github.com/DrSemFrankenstein/simon-ai-image-kitchen](https://github.com/DrSemFrankenstein/simon-ai-image-kitchen) (if the URL still shows `AI-Image-Kitchen`, rename the repository in GitHub Settings; see [GITHUB_PUBLISH.md](./GITHUB_PUBLISH.md)).
 
 <p align="center">
   <img src="docs/screenshots/mix-quick-pick.png" alt="Mix screen with two image slots, style picker, and quick pick grid" width="320" />
@@ -88,7 +97,7 @@ Open **Settings** and add a [Gemini API key](https://aistudio.google.com/apikey)
 | `npm run build` | Production build in `dist/` |
 | `npm run preview` | Preview the build |
 
-Deploy `dist/` to any static host (GitHub Pages, Cloudflare Pages, Vercel). For GitHub Pages, set `base` in `vite.config.ts` to your repo path if needed.
+Deploy `dist/` to any static host (GitHub Pages, Cloudflare Pages, Vercel). This project uses GitHub Actions ([deploy-pages.yml](./.github/workflows/deploy-pages.yml)) with `VITE_BASE_PATH=/simon-ai-image-kitchen/` for the live example above.
 
 ## Before you publish (checklist)
 
