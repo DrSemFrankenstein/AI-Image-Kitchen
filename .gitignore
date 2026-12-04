@@ -9,7 +9,9 @@ lerna-debug.log*
 
 node_modules
 dist
+dev-dist
 dist-ssr
+tsconfig.tsbuildinfo
 *.local
 .env
 .env.*
