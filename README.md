@@ -1,6 +1,8 @@
 # Simon AI Image Kitchen
 
-GitHub repository name: **`simon-ai-image-kitchen`**. When Cursor offers *AI Image Kitchen*, replace it with `simon-ai-image-kitchen` in the publish box, or rename this folder (see below).
+**Live demo (GitHub Pages):** https://drsemfrankenstein.github.io/simon-ai-image-kitchen/ (after repo rename and deploy; see [GITHUB_PUBLISH.md](./GITHUB_PUBLISH.md)).
+
+Repository: https://github.com/DrSemFrankenstein/simon-ai-image-kitchen (rename from `AI-Image-Kitchen` in GitHub Settings if needed).
 
 A small portfolio project that helps you sketch **app icons, logos, and stickers** without opening a full design suite. Pick two photos or emojis, add a short text idea, choose a style, and let **Google Gemini** merge them into something you can export for mockups and side projects.
 

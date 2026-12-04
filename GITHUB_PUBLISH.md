@@ -1,36 +1,49 @@
-# Publish to GitHub as Simon AI Image Kitchen
+# GitHub: rename repo, Pages, and PWA
 
-Cursor / VS Code suggests **`AI-Image-Kitchen`** because the workspace folder on disk is named `AI Image Kitchen`. The app and `package.json` are already **`simon-ai-image-kitchen`**.
+## 1. Rename repository (required for correct URL)
 
-## Option A (quick)
+The repo is still [AI-Image-Kitchen](https://github.com/DrSemFrankenstein/AI-Image-Kitchen). Rename it to match the app and Pages base path:
 
-1. **Initialize Repository** in Source Control (repo root = this folder).
-2. Click **Publish to GitHub**.
-3. In the text field at the top, **replace** `AI Image Kitchen` with:
+1. Open https://github.com/DrSemFrankenstein/AI-Image-Kitchen/settings
+2. Under **Repository name**, change to: `simon-ai-image-kitchen`
+3. Click **Rename**
 
-   `simon-ai-image-kitchen`
+Then update your local remote:
 
-4. Choose public or private. The repo will be `DrSemFrankenstein/simon-ai-image-kitchen`.
-
-## Option B (folder name matches GitHub)
-
-1. Close Cursor completely (stops `node_modules` locks).
-2. In File Explorer, rename:
-
-   `C:\Projects\POCs\Demo4\AI Image Kitchen`
-
-   to
-
-   `C:\Projects\POCs\Demo4\simon-ai-image-kitchen`
-
-3. Delete the leftover `simon-ai-image-kitchen\image-kitchen-pwa` folder if it only contains an old `node_modules`.
-4. Open **`simon-ai-image-kitchen`** in Cursor.
-5. Run `npm install` here if needed, then publish (suggested name should match).
-
-## GitHub Pages
-
-If the repo is `simon-ai-image-kitchen`, set in `vite.config.ts`:
-
-```ts
-base: '/simon-ai-image-kitchen/',
+```bash
+git remote set-url origin https://github.com/DrSemFrankenstein/simon-ai-image-kitchen.git
 ```
+
+New repo URL: https://github.com/DrSemFrankenstein/simon-ai-image-kitchen
+
+## 2. GitHub Pages (automatic)
+
+Pushing to `main` runs [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml).
+
+After rename, enable Pages once:
+
+1. Repo **Settings** → **Pages**
+2. **Build and deployment** → Source: **GitHub Actions**
+
+Live site (after first successful deploy):
+
+https://drsemfrankenstein.github.io/simon-ai-image-kitchen/
+
+## 3. PWA Install button
+
+Open the **Pages URL** in Chrome or Edge (HTTPS). You should see **Install** in the address bar when:
+
+- Web app manifest is valid (192 + 512 PNG icons)
+- Service worker is registered (vite-plugin-pwa)
+
+Install does not appear on the raw `github.com/.../blob/` code view or on `localhost` until criteria are met; use the Pages URL.
+
+## 4. Local build for Pages path
+
+```bash
+$env:VITE_BASE_PATH="/simon-ai-image-kitchen/"
+npm run build:pages
+npm run preview
+```
+
+Open the preview URL and test Install.
